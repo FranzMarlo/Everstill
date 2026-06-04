@@ -243,7 +243,7 @@
             >
               <option value="">Select Book</option>
               @foreach($books as $book)
-                <option value="{{ $book->book_id }}">{{ $book->name }}</option>
+                <option value="{{ $book->id }}">{{ $book->name }}</option>
               @endforeach
             </select>
           </div>

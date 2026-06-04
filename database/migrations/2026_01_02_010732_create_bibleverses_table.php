@@ -8,11 +8,12 @@ return new class extends Migration {
     public function up(): void
     {
         Schema::create('bibleverses', function (Blueprint $table) {
-            $table->id(); // verse_id
-            $table->foreignId('book_id')->constrained('biblebooks')->onDelete('cascade');
-            $table->integer('chapter')->nullable();
-            $table->integer('verse')->nullable();
-            $table->text('text')->nullable();
+            $table->id();
+            $table->foreignId('devotion_id')->constrained('devotions')->onDelete('cascade');
+            $table->foreignId('book_id')->constrained('biblebook')->onDelete('cascade');
+            $table->integer('chapter');
+            $table->integer('verse');
+            $table->text('text');
             $table->timestamps();
         });
     }

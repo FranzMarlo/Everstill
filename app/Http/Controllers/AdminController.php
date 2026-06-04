@@ -92,7 +92,7 @@ class AdminController extends Controller
             'title' => 'required|string|max:255',
             'content' => 'required|string',
             'date_published' => 'required|date',
-            'verses.*.book_id' => 'required|exists:biblebook,book_id',
+            'verses.*.book_id' => 'required|exists:biblebook,id',
             'verses.*.chapter' => 'required|integer|min:1',
             'verses.*.verse' => 'required|integer|min:1',
             'verses.*.text' => 'required|string',

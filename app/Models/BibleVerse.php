@@ -23,6 +23,6 @@ class BibleVerse extends Model
 
     public function book()
     {
-        return $this->belongsTo(BibleBook::class, 'book_id', 'book_id');
+        return $this->belongsTo(BibleBook::class, 'book_id', 'id'); // ← id not book_id
     }
 }
